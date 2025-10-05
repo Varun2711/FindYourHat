@@ -1,5 +1,4 @@
 const prompt = require('prompt-sync')({sigint: true});
-const characters = require('./characters.js');
 
 class Game {
     #field;
